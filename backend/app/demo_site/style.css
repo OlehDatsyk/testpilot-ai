@@ -1,0 +1,22 @@
+body { font-family: system-ui, sans-serif; background: #f4f4f1; color: #1d1d1b; margin: 0; }
+.card { background: #fff; max-width: 420px; margin: 40px auto; padding: 24px; border-radius: 12px; border: 1px solid #e2e1db; }
+.card.wide { max-width: 760px; }
+.bar { display: flex; gap: 24px; align-items: center; padding: 12px 24px; background: #1d1d1b; color: #fff; }
+.bar button { margin-left: auto; }
+label { display: block; margin-top: 12px; font-size: 14px; }
+input { padding: 6px 8px; font-size: 14px; border: 1px solid #c9c7bf; border-radius: 6px; }
+form > input { width: 100%; box-sizing: border-box; }
+button { margin-top: 12px; padding: 8px 14px; border-radius: 6px; border: 1px solid #1d1d1b; background: #1d1d1b; color: #fff; cursor: pointer; }
+.products { list-style: none; padding: 0; }
+.products li { display: flex; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid #eee; }
+.products .name { flex: 1; }
+table { width: 100%; border-collapse: collapse; }
+td, th { text-align: left; padding: 6px; border-bottom: 1px solid #eee; }
+td input { width: 70px; }
+.row { display: flex; gap: 8px; align-items: center; }
+.row label { margin: 0; }
+.row button { margin: 0; }
+.error { color: #b42318; }
+.success { color: #067647; font-weight: 600; }
+.muted { color: #66655f; font-size: 14px; }
+code { background: #f0efe9; padding: 1px 4px; border-radius: 4px; }

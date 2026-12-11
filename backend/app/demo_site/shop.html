@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo Shop - Products</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <strong>Demo Shop</strong>
+      <span>Signed in as <span data-testid="user-email" id="user-email"></span></span>
+      <span>Cart: <span data-testid="cart-count" id="cart-count">0</span></span>
+      <button type="button" id="logout" data-testid="logout">Sign out</button>
+    </header>
+    <main class="card wide">
+      <h1>Products</h1>
+      <ul class="products" data-testid="product-list">
+        <li data-testid="product" data-sku="mug">
+          <span class="name">TestPilot mug</span> <span class="price" data-testid="price-mug">12.00</span>
+          <button type="button" data-testid="add-mug" data-add="mug">Add to cart</button>
+        </li>
+        <li data-testid="product" data-sku="shirt">
+          <span class="name">Bug hunter T-shirt</span> <span class="price" data-testid="price-shirt">25.00</span>
+          <button type="button" data-testid="add-shirt" data-add="shirt">Add to cart</button>
+        </li>
+        <li data-testid="product" data-sku="sticker">
+          <span class="name">Green check sticker</span> <span class="price" data-testid="price-sticker">3.50</span>
+          <button type="button" data-testid="add-sticker" data-add="sticker">Add to cart</button>
+        </li>
+      </ul>
+
+      <h2>Cart</h2>
+      <p class="muted">Quantity must be between 1 and 10 per item.</p>
+      <table data-testid="cart-table">
+        <thead><tr><th>Item</th><th>Quantity</th><th>Line total</th><th></th></tr></thead>
+        <tbody id="cart-body"></tbody>
+      </table>
+      <p id="cart-empty" data-testid="cart-empty">Your cart is empty.</p>
+      <p id="qty-error" class="error" data-testid="qty-error" role="alert" hidden></p>
+
+      <form id="discount-form" class="row" novalidate>
+        <label for="discount">Discount code</label>
+        <input id="discount" data-testid="discount-code" />
+        <button type="submit" data-testid="apply-discount">Apply</button>
+      </form>
+      <p id="discount-msg" data-testid="discount-message" role="status"></p>
+      <p>Total: <strong data-testid="cart-total" id="cart-total">0.00</strong></p>
+
+      <h2>Checkout</h2>
+      <form id="checkout-form" novalidate>
+        <label for="full-name">Full name</label>
+        <input id="full-name" data-testid="checkout-name" />
+        <label for="zip">Postcode (5 digits)</label>
+        <input id="zip" data-testid="checkout-zip" />
+        <label><input type="checkbox" id="terms" data-testid="checkout-terms" /> I accept the terms</label>
+        <p id="checkout-error" class="error" data-testid="checkout-error" role="alert" hidden></p>
+        <button type="submit" data-testid="place-order">Place order</button>
+      </form>
+      <p id="order-confirmation" class="success" data-testid="order-confirmation" hidden></p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
