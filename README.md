@@ -7,7 +7,7 @@ a failure you can get an analysis and a bug report you can export as Markdown or
 
 ![CI](https://github.com/OlehDatsyk/testpilot-ai/actions/workflows/ci.yml/badge.svg)
 
-> **Status: v1.0.0, a tested portfolio/MVP project.** The AI providers were only tested with simulated
+> **Status: v1.0.1, a tested portfolio/MVP project.** The AI providers were only tested with simulated
 > responses, and no public deployment exists yet (a free Render Blueprint is included).
 > [PROJECT_REVIEW.md](PROJECT_REVIEW.md) lists what was tested, what the audit found and the known limitations.
 
